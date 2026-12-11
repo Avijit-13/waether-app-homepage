@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App Homepage</title>
+  <style>
+    body {
+      background-color: #1a1c2c;
+      background-image: radial-gradient(circle, white 2px, transparent 2px);
+      background-size: 40px 40px;
+      background-repeat: repeat;
+      background-position: top center;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding-top: 40px;
+      margin: 0;
+    }
+
+    .weather-card {
+      width: 400px;
+      border: 1px solid white;
+      border-radius: 20px;
+      background-image: linear-gradient(to bottom right, #1e90ff, #87cefa);
+      text-align: center;
+      padding: 25px;
+      box-sizing: border-box;
+    }
+
+    .weather-icon {
+      font-size: 70px;
+      animation: floatCloud 2s infinite alternate;
+      margin: 10px 0;
+    }
+
+    @keyframes floatCloud {
+      from {
+        transform: translateY(0);
+      }
+      to {
+        transform: translateY(10px);
+      }
+    }
+
+    .forecast-section {
+      width: 400px;
+      border: 1px solid white;
+      border-radius: 15px;
+      background-image: radial-gradient(circle, white, #add8e6);
+      color: #003366;
+      padding: 20px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="weather-card">
+    <h1>Current Weather</h1>
+    <div class="weather-icon">⛅</div>
+    <h2>22°C</h2>
+    <p>Partly Cloudy</p>
+  </div>
+
+  <div class="forecast-section">
+    <h3>3-Day Forecast</h3>
+    <p>Monday: ☀️ 24°C</p>
+    <p>Tuesday: ⛅ 21°C</p>
+    <p>Wednesday: 🌧️ 18°C</p>
+  </div>
+
+</body>
+</html>
